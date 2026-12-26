@@ -772,7 +772,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/825.asm"
 
-.INCLUDE "data/events/cardinal_rotation.asm"
+.INCLUDE "data/events/actionscript_cardinal_rotation.asm"
 
 .INCLUDE "data/events/scripts/826.asm"
 
@@ -1948,7 +1948,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/171.asm"
 
-.INCLUDE "data/events/cardinal_rotation_copy.asm"
+.INCLUDE "data/events/actionscript_cardinal_rotation_copy.asm"
 
 .INCLUDE "data/events/scripts/172.asm"
 
